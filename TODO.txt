@@ -1,0 +1,18 @@
+Get pi bound to git repo
+
+compile current version on phone
+get emulator working?
+
+recently completed undo
+e2b on phone
+journal_ai embedding gemma 2
+sub tasks
+ideas for updates section
+image support
+default due date today
+overdue open by default
+EDC items
+inventory
+resource use on phone for app
+notifications
+fps/energy drain
