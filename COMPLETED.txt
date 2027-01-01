@@ -1,0 +1,2 @@
+Fix AGENTS.md
+get auto compact working
