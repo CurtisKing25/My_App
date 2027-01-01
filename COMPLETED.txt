@@ -1,2 +1,4 @@
 Fix AGENTS.md
 get auto compact working
+compile current version on phone
+get emulator working
